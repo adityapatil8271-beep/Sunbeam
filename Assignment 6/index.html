@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Assignment 6 - DOM Manipulation</title>
+
+    <!-- Link CSS File -->
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Q1 Counter Application -->
+
+        <div class="card">
+
+            <h1>Counter Application</h1>
+
+            <h2 id="counter">0</h2>
+
+            <div class="buttons">
+
+                <button class="decrement" onclick="decrement()">
+                    - Decrement
+                </button>
+
+                <button class="increment" onclick="increment()">
+                    + Increment
+                </button>
+
+                <button class="reset" onclick="reset()">
+                    Reset
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Q2 To-Do List Application -->
+
+        <div class="card">
+
+            <h1>To-Do List</h1>
+
+            <div class="input-area">
+
+                <input type="text" id="taskInput"
+                placeholder="Enter a task...">
+
+                <button class="add-btn" onclick="addTask()">
+                    + Add Task
+                </button>
+
+            </div>
+
+            <div class="stats">
+
+                <p>Total Tasks: <span id="total">0</span></p>
+
+                <p>Completed: <span id="completedCount">0</span></p>
+
+            </div>
+
+            <ul id="taskList"></ul>
+
+        </div>
+
+    </div>
+
+    <!-- Link JavaScript File -->
+    <script src="index.js"></script>
+
+</body>
+</html>
